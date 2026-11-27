@@ -45,3 +45,10 @@ Prepared with ChatGPT assistance for mathematical and maintainer review.
 
 The companion code package contains readable source, two independent patches,
 version pins, checksums and validation logs.
+
+PUBLICATION UPDATE
+
+The final comments are posted and the mathematics is submitted in two
+independent PRs, with the header maintenance proposal separate. See
+publication.json and pull_request_draft.txt for the complete index.
+Files ending _draft.txt now contain the actual published texts and links.

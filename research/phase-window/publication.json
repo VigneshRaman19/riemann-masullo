@@ -1,0 +1,58 @@
+{
+  "account": "VigneshRaman19",
+  "repository": "https://github.com/VigneshRaman19/riemann-masullo",
+  "report_directory": "https://github.com/VigneshRaman19/riemann-masullo/tree/research/phase-window-notes/research/phase-window",
+  "validation_base": "6dfe34ef2ef48f1f2c2cfd2274b73663a0eac07c",
+  "publication_branch_parent": "9a5444b33049d54fe72196a63c50d9017b3ece69",
+  "comments": {
+    "7336": {
+      "url": "https://github.com/mccorvie/riemann-masullo/issues/7336#issuecomment-7221409756",
+      "id": 7221409756,
+      "author": "VigneshRaman19",
+      "created_at": "2026-11-27T14:55:50Z"
+    },
+    "7353": {
+      "url": "https://github.com/mccorvie/riemann-masullo/issues/7353#issuecomment-7221408045",
+      "id": 7221408045,
+      "author": "VigneshRaman19",
+      "created_at": "2026-11-27T14:55:45Z"
+    }
+  },
+  "pull_requests": {
+    "7793": {
+      "url": "https://github.com/mccorvie/riemann-masullo/pull/7793",
+      "head_sha": "cd024ac508677fc6dc5513f8320ec337e95014b6",
+      "branch": "maintenance/module-root-headers",
+      "state": "open",
+      "merged": false,
+      "changed_files": 18,
+      "base_sha": "519f8bd87927d281fcbf5fa521891005b4c26e45"
+    },
+    "7794": {
+      "url": "https://github.com/mccorvie/riemann-masullo/pull/7794",
+      "head_sha": "841de62d7dec4dedea99b1f3a2d0c0176b2446ce",
+      "branch": "contribution/scalar-phase-certificates",
+      "state": "open",
+      "merged": false,
+      "changed_files": 3,
+      "base_sha": "519f8bd87927d281fcbf5fa521891005b4c26e45"
+    },
+    "7795": {
+      "url": "https://github.com/mccorvie/riemann-masullo/pull/7795",
+      "head_sha": "ccaabc474dc879d5e5e02a1a7d61a555d80bb8cf",
+      "branch": "contribution/moving-window-bounds",
+      "state": "open",
+      "merged": false,
+      "changed_files": 2,
+      "base_sha": "519f8bd87927d281fcbf5fa521891005b4c26e45"
+    }
+  },
+  "remote_source_files_verified": 23,
+  "remote_source_verification": "Git blob hashes agree with all checked local files",
+  "workflow_snapshot": {
+    "arithmetic": "in_progress",
+    "analytic": "in_progress",
+    "maintenance": "success"
+  },
+  "publication_complete": true
+}
