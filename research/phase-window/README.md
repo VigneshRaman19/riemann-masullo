@@ -24,4 +24,4 @@ All 49 new public theorems compiled and passed an axiom audit using only `propex
 
 The full weighted trace-class assembly and actual quartic-character specialization are mathematical proofs in the report, not complete new Lean formalizations. The improved normal bound requires structural hypotheses not established for the genuine arithmetic operator. Each finite bad record pattern is realized by a character power that can depend on the pattern; one fixed character realizing the infinite exceptional sequence has not been constructed.
 
-These contributions leave #7336, #7353, and the main trace-formula gap open. The PRs are submitted for human review. See `publication.json` and the source packages for the precise validation base, formal boundary, source hashes, and publication receipts.
+These contributions leave #7336, #7353, and the main trace-formula gap open. All three GitHub PR checks passed; the PRs are submitted for human review. See `publication.json` and the source packages for the precise validation base, formal boundary, source hashes, and publication receipts.

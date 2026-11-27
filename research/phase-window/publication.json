@@ -50,9 +50,16 @@
   "remote_source_files_verified": 23,
   "remote_source_verification": "Git blob hashes agree with all checked local files",
   "workflow_snapshot": {
-    "arithmetic": "in_progress",
-    "analytic": "in_progress",
+    "arithmetic": "success",
+    "analytic": "success",
     "maintenance": "success"
   },
-  "publication_complete": true
+  "publication_complete": true,
+  "workflow_runs": {
+    "arithmetic": 46020209849,
+    "analytic": 46020223966,
+    "maintenance": 46019681547
+  },
+  "verified_at_utc": "2026-11-27T15:01:08.482110+00:00",
+  "automatic_issue_closing_directives": false
 }
